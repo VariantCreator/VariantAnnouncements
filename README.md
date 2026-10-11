@@ -83,7 +83,7 @@ Existing maintenance messages stay available under **Existing notices**. These s
 
 ## Tip presets
 
-Open **Messages → Tips → Browse tip presets**. Choose **Vanilla basics**, **Variant regular** or **Variant HUGE** and preview the categories before importing.
+Open **Messages → Tips**. The **Vanilla basics**, **Variant regular** and **Variant HUGE** choices appear at the top. Choose a pack, then use **Add missing preset tips**. **Preview categories** shows the included messages.
 
 The regular and HUGE tips cover your packs' progression, portals, resurrection, storage, gear and building. HUGE also includes its expanded world and winter rules. Review them against your server settings before enabling them.
 
@@ -97,6 +97,8 @@ Change these under **World events → Bosses**. Summon and kill notices are on b
 - **{player} defeated {boss}!**
 
 Summon notices name the player whose altar offering was accepted. Failed offerings do not send a notice. Kill notices include repeat kills.
+
+Some altar rituals run entirely on the summoning player's PC. Installing Announcements on that PC lets the server receive the successful offering and name the player. Without it, those rituals keep Valheim's original notice. Other players still do not need the mod.
 
 When players fight together, the notice names the fighters credited by the game. Matching progression notices are skipped so one kill does not send two messages.
 
@@ -145,7 +147,7 @@ Enter times in 24-hour format: **05:00, 15:00** means 5 AM and 3 PM.
 
 ## Updating
 
-Stop the server and close Valheim before replacing the DLL. Update the server and any admin PCs to **1.3.0** together. Older admin editors cannot edit the new settings. Keep only one copy of `VariantAnnouncements.dll` in each installation.
+Stop the server and close Valheim before replacing the DLL. Update the server and any admin PCs to **1.3.1** together. Admin editors older than 1.3.0 cannot edit these settings. Keep only one copy of `VariantAnnouncements.dll` in each installation.
 
 Keep your config and history files to save messages, player visits and milestone history. Old ScheduledMessages settings are imported on first use if no Announcements settings exist.
 

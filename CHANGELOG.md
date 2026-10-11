@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.1
+
+- Fixed missed boss defeat notices when a player's device runs the fight.
+- Installed clients now share successful local altar offerings so the server can name the summoner.
+- Tip preset choices and the import button now appear at the top of Messages → Tips.
+- Searching for presets opens the Tips page. Returning to Tips brings the choices back into view.
+- Keeps existing messages, settings and boss totals.
+
 ## 1.3.0
 
 - Rebuilt the editor with wood panels, bronze trim and a left menu.
