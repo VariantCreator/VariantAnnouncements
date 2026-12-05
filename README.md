@@ -147,7 +147,7 @@ Enter times in 24-hour format: **05:00, 15:00** means 5 AM and 3 PM.
 
 ## Updating
 
-Stop the server and close Valheim before replacing the DLL. Update the server and any admin PCs to **1.3.1** together. Admin editors older than 1.3.0 cannot edit these settings. Keep only one copy of `VariantAnnouncements.dll` in each installation.
+Stop the server and close Valheim before replacing the DLL. Update the server and any admin PCs to **1.3.2** together. Admin editors older than 1.3.0 cannot edit these settings. Keep only one copy of `VariantAnnouncements.dll` in each installation.
 
 Keep your config and history files to save messages, player visits and milestone history. Old ScheduledMessages settings are imported on first use if no Announcements settings exist.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2
+
+* Updated for Valheim 1.0.32.
+
 ## 1.3.1
 
 - Fixed missed boss defeat notices when a player's device runs the fight.
